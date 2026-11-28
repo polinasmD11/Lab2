@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контакти, реєстрація у фан-клубі, форма входу та зворотний зв'язок проєкту про Кіану Рівза.">
+  <meta name="keywords" content="Кіану Рівз контакти, фан-клуб, реєстрація, зворотний зв'язок">
+  <meta name="author" content="Студентський веб-проєкт">
+  <title>Кіану Рівз — Контакти та форми</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <a href="#contact-main" class="skip-link">Перейти до форм</a>
+
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Повернутися на головну">
+        <span class="brand-badge">KR</span>
+        <span class="brand-title">КІАНУ РІВЗ</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Навігація сторінки контактів">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">← НА ГОЛОВНУ</a></li>
+          <li><a href="#registration-section" class="nav-link">ФОРМА РЕЄСТРАЦІЇ</a></li>
+          <li><a href="#login-section" class="nav-link">ФОРМА ВХОДУ</a></li>
+          <li><a href="#feedback-section" class="nav-link">ЗВОРОТНИЙ ЗВ'ЯЗОК</a></li>
+          <li><a href="#quick-modal" class="nav-link nav-link--accent">ШВИДКИЙ ЗАПИТ (МОДАЛЬНЕ ВІКНО)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contact-main" class="container contact-page">
+
+    <section class="card showcase-section clearfix" aria-labelledby="showcase-title">
+      <h1 id="showcase-title">Фан-спільнота та творчі проєкти Кіану Рівза</h1>
+
+      <div class="showcase-grid">
+
+        <div class="float-demo-box clearfix">
+          <img src="images/arch-motorcycle_logo_info-motors.jpg" alt="Мотоцикли ARCH Motorcycle" class="img-float-left" width="240" height="170">
+          <p>
+            <strong>Загальна інформація про тему:</strong> Кіану Рівз відомий не лише своїми культовими ролями у кіно,
+            але й пристрастю до інженерії та музики. Разом із Гардом Холлінгером він заснував кастомне
+            мотоательє <em>ARCH Motorcycle</em>, де кожен байк збирається індивідуально під власника.
+          </p>
+
+          <img src="images/band.jpe" alt="Рок-гурт Dogstar" class="img-float-right" width="240" height="170">
+          <p>
+            Окрім мотоспорту, Кіану є бас-гітаристом альтернативного рок-гурту <strong>Dogstar</strong>,
+            який у 2023 році повернувся на сцену з новим альбомом <em>Somewhere Between the Power Lines and Palm Trees</em>.
+            Ви можете приєднатися до нашої спільноти прихильників, заповнивши анкету нижче або надіславши запитання.
+          </p>
+
+          <div class="no-float-row">
+            <img src="images/brsrk.webp" alt="Серія коміксів BRZRKR" class="img-no-float" width="240" height="150">
+            <p class="no-float-caption">
+              <small>Зображення без обтікання текстом (<code>clear: both</code>): авторська серія графічних романів <strong>BRZRKR</strong>, створена Кіану Рівзом.</small>
+            </p>
+          </div>
+        </div>
+
+
+        <div class="stacked-cards-wrapper" aria-label="Декоративний каскад кадрів">
+          <div class="stack-card stack-card--1">
+            <img src="images/speed.jpg" alt="Кадр Швидкість 1994" width="220" height="260">
+          </div>
+          <div class="stack-card stack-card--2">
+            <img src="images/Matrix frame .jpe" alt="Кадр Матриця 1999" width="220" height="260">
+          </div>
+          <div class="stack-card stack-card--3">
+            <img src="images/JW Frame.jpg" alt="Кадр Джон Уік 2014" width="220" height="260">
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <div class="forms-tabs-bar" role="navigation" aria-label="Швидкий перехід між формами">
+      <a href="#registration-section" class="tab-pill">Форма реєстрації</a>
+      <a href="#login-section" class="tab-pill">Форма входу</a>
+      <a href="#feedback-section" class="tab-pill">Форма зворотного зв'язку</a>
+    </div>
+
+
+    <section id="registration-section" class="form-card form-card--register">
+      <h2>Форма реєстрації у фан-клубі</h2>
+      <form id="registerForm" action="#registration-section" method="post" enctype="multipart/form-data">
+        <fieldset class="form-fieldset">
+          <legend>Персональні дані учасника</legend>
+
+          <div class="register-grid">
+
+            <div class="register-col">
+              <div class="avatar-preview" aria-hidden="true">
+                <svg viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <circle cx="32" cy="22" r="11"></circle>
+                  <path d="M12 54c0-11 9-18 20-18s20 7 20 18"></path>
+                </svg>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-name">Ім'я *</label>
+                <input type="text" id="reg-name" name="first_name" placeholder="Введіть ваше ім'я" minlength="2" maxlength="30" required autocomplete="given-name">
+              </div>
+
+              <div class="form-group">
+                <label for="reg-surname">Прізвище *</label>
+                <input type="text" id="reg-surname" name="last_name" placeholder="Введіть ваше прізвище" minlength="2" maxlength="40" required autocomplete="family-name">
+              </div>
+
+              <fieldset class="radio-group">
+                <legend>Стать</legend>
+                <label class="inline-option">
+                  <input type="radio" name="gender" value="male" checked> Чоловіча
+                </label>
+                <label class="inline-option">
+                  <input type="radio" name="gender" value="female"> Жіноча
+                </label>
+                <label class="inline-option">
+                  <input type="radio" name="gender" value="other"> Інша
+                </label>
+              </fieldset>
+
+              <div class="form-row-split">
+                <div class="form-group">
+                  <label for="reg-age">Вік</label>
+                  <input type="number" id="reg-age" name="age" min="12" max="110" step="1" value="21">
+                </div>
+
+                <div class="form-group">
+                  <label for="reg-dob">Дата народження</label>
+                  <input type="date" id="reg-dob" name="birth_date" min="1920-01-01" max="2015-12-31">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-fav-movie">Улюблений фільм Кіану (підказки)</label>
+                <input list="keanu-movies" id="reg-fav-movie" name="favorite_movie" placeholder="Оберіть або введіть назву">
+                <datalist id="keanu-movies">
+                  <option value="Матриця (1999)">
+                  <option value="Джон Уік (2014)">
+                  <option value="Швидкість (1994)">
+                  <option value="Адвокат диявола (1997)">
+                  <option value="Константин (2005)">
+                </datalist>
+              </div>
+            </div>
+
+
+            <div class="register-col">
+              <div class="form-group">
+                <label for="reg-country">Країна проживання *</label>
+                <select id="reg-country" name="country" required>
+                  <option value="">-- Оберіть країну проживання --</option>
+                  <option value="ua" selected>Україна</option>
+                  <option value="ca">Канада</option>
+                  <option value="pl">Польща</option>
+                  <option value="de">Німеччина</option>
+                  <option value="us">США</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-phone">Номер телефону *</label>
+                <input type="tel" id="reg-phone" name="phone" placeholder="+380991234567" pattern="^\+?[0-9]{10,13}$" title="Введіть номер у форматі +380XXXXXXXXX" required>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-social">Соцмережа (URL профілю)</label>
+                <input type="url" id="reg-social" name="social_url" placeholder="https://instagram.com/username">
+              </div>
+
+              <div class="form-group">
+                <label for="reg-email">Електронна пошта *</label>
+                <input type="email" id="reg-email" name="email" placeholder="name@example.com" required autocomplete="email">
+              </div>
+
+              <div class="form-group">
+                <label for="reg-password">Пароль (мінімум 8 символів) *</label>
+                <input type="password" id="reg-password" name="password" placeholder="Введіть надійний пароль" minlength="8" required>
+              </div>
+
+              <div class="form-row-split">
+                <div class="form-group">
+                  <label for="reg-color">Колір бейджа учасника</label>
+                  <input type="color" id="reg-color" name="badge_color" value="#10b981">
+                </div>
+
+                <div class="form-group">
+                  <label for="reg-rating">Рівень фаната (1–10)</label>
+                  <input type="range" id="reg-rating" name="fan_level" min="1" max="10" value="9">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-avatar">Фото для профілю (.jpg, .png)</label>
+                <input type="file" id="reg-avatar" name="avatar_file" accept=".jpg,.jpeg,.png">
+              </div>
+
+              <input type="hidden" name="form_source" value="keanu_fanclub_v1">
+
+              <div class="checkbox-group">
+                <label class="inline-option">
+                  <input type="checkbox" name="terms_agree" required>
+                  Чи згідні Ви з умовами спільноти? *
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary">Зареєструватися</button>
+            <button type="reset" class="btn btn--secondary">Відміна / Очистити</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+
+    <section id="login-section" class="form-card form-card--login">
+      <h2>Форма входу</h2>
+      <form id="loginForm" action="#login-section" method="post">
+        <fieldset class="form-fieldset">
+          <legend>Авторизація учасника</legend>
+
+          <div class="form-group">
+            <label for="login-user">Логін або Email *</label>
+            <input type="text" id="login-user" name="login" placeholder="Введіть логін" minlength="3" required autocomplete="username">
+          </div>
+
+          <div class="form-group">
+            <label for="login-pass">Пароль *</label>
+            <input type="password" id="login-pass" name="login_password" placeholder="Введіть пароль" minlength="6" required autocomplete="current-password">
+          </div>
+
+          <div class="form-actions form-actions--center">
+            <button type="submit" class="btn btn--success">Вхід</button>
+            <a href="#quick-modal" class="btn btn--outline">Швидке повідомлення</a>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+
+    <section id="feedback-section" class="form-card form-card--feedback">
+      <h2>Форма зворотного зв'язку</h2>
+      <form id="feedbackForm" action="#feedback-section" method="post">
+        <fieldset class="form-fieldset">
+          <legend>Напишіть адміністрації фан-проєкту</legend>
+
+          <div class="feedback-grid">
+            <div class="feedback-left">
+              <div class="form-group">
+                <label for="fb-name">Ім'я *</label>
+                <input type="text" id="fb-name" name="sender_name" placeholder="Ваше ім'я" required>
+              </div>
+
+              <div class="form-group">
+                <label for="fb-email">Електронна пошта *</label>
+                <input type="email" id="fb-email" name="sender_email" placeholder="your@email.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="fb-topic">Тема повідомлення *</label>
+                <select id="fb-topic" name="topic" required>
+                  <option value="">-- Оберіть тему --</option>
+                  <option value="biography">Доповнити біографію Кіану Рівза</option>
+                  <option value="arch">Питання про ARCH Motorcycle / Dogstar</option>
+                  <option value="charity">Благодійні ініціативи</option>
+                  <option value="other">Інша пропозиція</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn--warning">Відправити</button>
+            </div>
+
+            <div class="feedback-right">
+              <div class="form-group full-height-group">
+                <label for="fb-message">Повідомлення *</label>
+                <textarea id="fb-message" name="message" rows="8" placeholder="Напишіть текст вашого повідомлення..." minlength="10" required></textarea>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+
+    <section class="card social-bar" aria-label="Посилання на соціальні мережі">
+      <span class="social-bar__title">Посилання на соц. мережі:</span>
+      <div class="social-circles">
+        <a href="https://www.instagram.com/archmotorcycle/" target="_blank" rel="noopener" class="social-circle" aria-label="Instagram ARCH Motorcycle">IG</a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="social-circle" aria-label="YouTube Dogstar">YT</a>
+        <a href="https://www.imdb.com/name/nm0000206/" target="_blank" rel="noopener" class="social-circle" aria-label="IMDb Кіану Рівз">IMDb</a>
+        <a href="https://x.com/" target="_blank" rel="noopener" class="social-circle" aria-label="X Twitter">X</a>
+      </div>
+    </section>
+  </main>
+
+
+  <div id="quick-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-window">
+      <div class="modal-header">
+        <h3 id="modal-title">Швидкий запит до фан-клубу</h3>
+        <a href="#contact-main" class="modal-close" aria-label="Закрити модальне вікно">&times;</a>
+      </div>
+      <form action="#contact-main" method="post" class="modal-body">
+        <div class="form-group">
+          <label for="modal-email">Ваш Email для відповіді *</label>
+          <input type="email" id="modal-email" name="modal_email" placeholder="fan@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="modal-question">Коротке запитання *</label>
+          <textarea id="modal-question" name="modal_question" rows="4" placeholder="Запитайте про фільми, концерти Dogstar або ARCH..." required></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn--primary">Надіслати запит</button>
+          <a href="#contact-main" class="btn btn--secondary">Закрити</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <a href="#top" class="fixed-top-btn" aria-label="Повернутися на початок сторінки" title="На початок сторінки">▲</a>
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Copyright &copy; 2026 ТР-52 Поліна Смєлова проєкт про Кіану Рівза</span>
+      <span class="footer-sep">|</span>
+      <a href="tel:+380991234567">mob. +38 (099) 123-45-67</a>
+      <span class="footer-sep">|</span>
+      <a href="mailto:keanu.fanproject@example.com">email: keanu.fanproject@example.com</a>
+      <span class="footer-sep">|</span>
+      <span>telegram: @keanu_reeves_ua</span>
+    </div>
+  </footer>
+</body>
+</html>
